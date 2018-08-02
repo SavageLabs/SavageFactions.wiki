@@ -1,4 +1,6 @@
 # Savage Factions Permissions List
+
+
 ## Factions Kits Help
   Admin Kit - All Factions Permissions To Handle Anything Inside of Savage Factions.
   Mod Kit - All Factions Permissions Exempting Configuration Modification/Persistance.
@@ -8,7 +10,7 @@
   
 
 
-
+### Permissions/Kits
 
   factions.kit.admin:
     description: All faction permissions.
