@@ -1,4 +1,14 @@
 # Savage Factions Permissions List
+## Factions Kits Help
+  Admin Kit - All Factions Permissions To Handle Anything Inside of Savage Factions.
+  Mod Kit - All Factions Permissions Exempting Configuration Modification/Persistance.
+  HalfMod Kit - Claiming, Bypassing, Kicking and Factions ChatSpy for ANY Faction.
+  FullPlayer Kit - Mostly Any Permission That is Needed for a Regular Factions Player without some enhanced feature permissions.
+  HalfPlayer Kit - Mostly Any Permission That is Needed for a Regular Factions Player without Faction Creation Permissions, and Title Permissions
+  
+
+
+
 
   factions.kit.admin:
     description: All faction permissions.
