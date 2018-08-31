@@ -326,3 +326,7 @@
     description: broadcast your coords to the player
   factions.chest:
     description: Open virtual shared faction chest
+  factions.paypal.viewall
+    description: View other factions' paypal ID
+  factions.paypal
+    description: Set/view your own faction's paypal.
