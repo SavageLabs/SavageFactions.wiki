@@ -330,3 +330,5 @@
     description: View other factions' paypal ID
   factions.paypal
     description: Set/view your own faction's paypal.
+  factions.claimat:
+    description: click to claim permission node for /f map
