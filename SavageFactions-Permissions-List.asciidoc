@@ -107,6 +107,7 @@
       factions.ban
       factions.fly
       factions.tnt
+      factions.tntfill
       factions.checkpoint
       factions.rules
       factions.setwarp
