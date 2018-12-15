@@ -10,12 +10,12 @@ FPlayer fPlayer = FPlayers.getInstance().getByPlayer(Player);
 Role role = fPlayer.getRole();
 if (role == Role.MODERATOR){
 // Do something
-}```
+}
 
 
 Getting the Faction
 
-```java
+
 
 // Getting the faction by FLocation/Location & tag
 Faction faction = null;
@@ -25,12 +25,11 @@ FLocation fLoc = new FLocation(location);
 faction = Board.getInstance().getFactionAt(fLoc);
 
 // By Faction Name/Tag
-faction = Factions.getInstance().getByTag(String)```
-
+faction = Factions.getInstance().getByTag(String)
 
 Claiming & Unclaiming
 
-```java
+
 
 // Claiming
 Board.getInstance().setFactionAt(Faction, FLocation);
@@ -40,11 +39,11 @@ Board.getInstance().removeAt(FLocation);
 
 // Unclaim All
 String factionId = faction.getId();
-Board.getInstance().unclaimAll(factionId);```
+Board.getInstance().unclaimAll(factionId);
 
 Faction Relations
 
-```java
+
 
 // Get relation to faction
 Relation rel = faction.getRelationTo(targetFaction);
