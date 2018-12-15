@@ -5,3 +5,4 @@ Navigate to any of the tabs in this wiki to help you better understand what Sava
 ## Table of Contents
 * [Placeholders](https://github.com/ProSavage/SavageFactions/wiki/Savage-Factions-Placeholders)
 * [Permission List](https://github.com/ProSavage/SavageFactions/wiki/SavageFactions-Permissions-List)
+* [API](https://github.com/ProSavage/SavageFactions/wiki/API-Usage)
