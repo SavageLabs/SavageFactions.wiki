@@ -1,2 +1,7 @@
 # Savage Factions
-First off, thank you for deciding to use Savage Factions. Navigate to Any of The Tabs in this Wiki, To Help You Better Understand What Savage Factions Is.
+First off, thank you for deciding to use Savage Factions. 
+Navigate to any of the tabs in this wiki to help you better understand what Savage Factions is.
+
+## Table of Contents
+* [Placeholders](https://github.com/ProSavage/SavageFactions/wiki/Savage-Factions-Placeholders)
+* [Permission List](https://github.com/ProSavage/SavageFactions/wiki/SavageFactions-Permissions-List)
