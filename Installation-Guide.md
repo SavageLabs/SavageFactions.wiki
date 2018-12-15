@@ -1,4 +1,4 @@
-# Installation-Guide
+# Installation Guide
 Installing SavageFactions is easier than you think, here are a few easy steps to get you up and running.
 
  1. Download Essentials & Vault as they are required dependencies and the plugin will not run without them.
