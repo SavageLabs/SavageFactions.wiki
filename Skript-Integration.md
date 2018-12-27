@@ -2,7 +2,7 @@
 If Skript is found in the server, SavageFactions will automatically register as a skript addon. There is no need to get external jars for it. You will get a message in the enable for Factions that the skript addon was registered.
 
 If you need help with Skript head over to SkUnity, a community for skript users.
-Here is a link to their discord:[https://discord.gg/0l3WlzBPKX7WNjkf](https://discord.gg/0l3WlzBPKX7WNjkf)`
+Here is a link to their discord: [https://discord.gg/0l3WlzBPKX7WNjkf](https://discord.gg/0l3WlzBPKX7WNjkf)
 
 Currently the skript support is minimal, but I will slowly be adding to it.
 
