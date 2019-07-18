@@ -26,4 +26,5 @@ Below is a list of SaberFactions current features and whats to come!
 ## Special Permissions/Commands
 These permissions only differentiate from SavageFactions and are exclusive to SaberFactions
 
-
+|     Command    |                                  Permission                                 |         Description         |
+|:----------:|:--------------------------------------------------------------------------:|:-----------------------------:|
