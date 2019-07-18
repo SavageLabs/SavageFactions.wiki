@@ -28,3 +28,14 @@ These permissions only differentiate from SavageFactions and are exclusive to Sa
 
 |     Command    |                                  Permission                                 |         Description         |
 |:----------:|:--------------------------------------------------------------------------:|:-----------------------------:|
+| /f alts         | factions.alts             | access to alt commands |
+| /f corner         | factions.claim.radius             | access to f corner (only when in corner chunk) |
+| /f points add <faction>        | factions.addpoints             | access to add points to faction |
+| /f points set <faction>        | factions.setpoints             | access to set # points to faction |
+| /f points remove <faction>        | factions.removepoints             | access to remove points to faction |
+| /f global         | none             | disable public chat (cannot see) and only allow faction based chats |
+| /f grace         | factions.grace             | access to toggle grace period on and off |
+| /f invsee <player name>         | factions.invsee             | allows players to view another faction members inventory |
+| /f viewchest <faction>        | factions.viewchest             | access to view and take out items from another factions chest |
+
+
