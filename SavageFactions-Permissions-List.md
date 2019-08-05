@@ -256,7 +256,10 @@ factions.money.*:
 |    `factions.paypal.viewall`    |                  View other factions' paypal ID                 |
 |        `factions.paypal`        |              Set/view your own faction's paypal ID              |
 |        `factions.claimat`       |          "Click-to-claim" permission node for `/f map`          |
-
+|      `factions.manageperms`     |                    Manage faction permissions                   |
+|      `factions.lockspawners`    |            Permission to lock spawner placing/breaking          |
+|          `factions.near`        |                     Allows players to use `f near`              |
+ 
 <details><summary>Raw permission list for copy-paste</summary>
 
 ```
