@@ -61,3 +61,4 @@ Faction Placeholder | Description
 %factionsuuid_faction_maxvaults% | Max vaults your faction can have
 %factionsuuid_faction_strikes% | Strikes your faction has
 %factionsuuid_faction_maxstrikes% | Max strikes your faction can get
+
