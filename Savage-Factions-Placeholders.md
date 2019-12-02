@@ -34,6 +34,8 @@ Faction Placeholder | Description
 %factionsuuid_faction_powermax% | Faction's max power
 %factionsuuid_faction_description% | Faction's long description
 %factionsuuid_faction_claims% | Number of claimed chunks
+%factionsuuid_faction_maxclaims% | Max Number of claimable chunks
+
 %factionsuuid_faction_founded% | Date your faction was founded
 %factionsuuid_faction_joining% | If your faction is allowing new members
 %factionsuuid_faction_peaceful% | If your faction is peaceful
@@ -57,3 +59,5 @@ Faction Placeholder | Description
 %factionsuuid_faction_kills% | Total kills your faction has
 %factionsuuid_faction_deaths% | Total deaths your faction has
 %factionsuuid_faction_maxvaults% | Max vaults your faction can have
+%factionsuuid_faction_strikes% | Strikes your faction has
+%factionsuuid_faction_maxstrikes% | Max strikes your faction can get
